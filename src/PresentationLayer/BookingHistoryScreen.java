@@ -53,3 +53,4 @@ public class BookingHistoryScreen extends BaseScreen {
         System.out.printf("Bookings: %d   Reserved income: PHP %,.2f%n", history.size(), total);
     }
 }
+
